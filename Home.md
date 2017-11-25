@@ -1,5 +1,5 @@
 # machineLearningRoboticGripper
-(by Duodecimo Fernandes, Nov 2017)
+
 
 This project uses gestures to control a robotic gripper.
 The gestures are captured by a webcam. They are classifyed into basic commands and then transmitted via USB to a Arduino board, that translates them into action.
@@ -36,7 +36,7 @@ There is a very rudimentary video of the project working on youtube (portuguese 
 
 ## Getting the job done
 
-The **roboticGripper.ipynb ** present in the root of this project is a [jupyter notebook](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb) with the complete code of this project plainly functional (but in it's first version, so, there is room for a lot of improvement).
+The **roboticGripper.ipynb** present in the root of this project is a [jupyter notebook](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb) with the complete code of this project plainly functional (but in it's first version, so, there is room for a lot of improvement).
 
 The project demands 3 phases:
 
