@@ -18,6 +18,8 @@ To be able to run this project, users will definitely need some materials (or eq
   - Desktop computer (at least i3 5th generation or equivalent)
   - External webcam (a decent one)
 
+![webcam](https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg)
+
 ## Installation
 
 Users are invited to install [anaconda](https://conda.io/docs/user-guide/install/index.htm).
