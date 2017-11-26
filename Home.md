@@ -1,4 +1,4 @@
-# machineLearningRoboticGripper
+# Machine Learning Robotic Gripper
 
 
 This project uses gestures to control a robotic gripper.
