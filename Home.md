@@ -18,7 +18,7 @@ To be able to run this project, users will definitely need some materials (or eq
   - Desktop computer (at least i3 5th generation or equivalent)
   - External webcam (a decent one)
 
-![webcam](https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg =100x200)
+![webcam](https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg |width=100)
 
 ## Installation
 
