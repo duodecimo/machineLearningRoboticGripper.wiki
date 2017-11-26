@@ -17,7 +17,7 @@ To be able to run this project, users will definitely need some materials (or eq
   - External font with 5 volts and 2.5A output.
   - Desktop computer (at least i3 5th generation or equivalent)
   - External webcam (a decent one)
-
+<img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg" width="100">
 ![webcam](https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg |width=100)
 
 ## Installation
