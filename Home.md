@@ -14,16 +14,22 @@ To be able to run this project, users will definitely need some materials (or eq
   - protoboard
   - bunch of jumpers. (at least 16)
   - Robotic gripper with 4 servos (movements: left, right, foward, back, up, down, grip, loose).
-  - External font with 5 volts and 2.5A output.
+  - External power source with 5 volts and 2.5A output.
   - Desktop computer (at least i3 5th generation or equivalent)
   - External webcam (a decent one)
 
 ### a visual guide to project materials
 
-|legend|image|
+|material|image|
 |------|-----------------------------|
-|using a webcam | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg" width="200"> |
-
+|Arduino Uno | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/arduinoUno.jpg" width="200"> |
+|USB cable| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/usbCable.jpg" width="200"> |
+|protoboard | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/protobard.jpg" width="200"> |
+|jumpers | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/jumpers.jpg" width="200"> |
+|robotic gripper | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripper.jpg" width="200"> |
+|power source | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/powersource.jpg" width="200"> |
+|desktop computer | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg" width="200"> |
+|webcam | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/webcam.jpg" width="200"> |
 
 ## Installation
 
