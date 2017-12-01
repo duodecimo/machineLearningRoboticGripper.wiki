@@ -52,9 +52,12 @@ There is a very rudimentary video of the project working on youtube (portuguese 
 
 As an early version, the [jupyter notebook](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb) **roboticGripper.ipynb**, that can be obteainned on the root of this project, has a complete code implementing the full project (but in it's first version, so, there is room for a lot of improvement).
 
-I believe it is worth to divide the code into at least 3 separate notebooks, more adequate to the nature of the project. I intend to take care of this task as soon as possible.
+Now we use 3 notebooks, each one executes one phase of the project, and they can be found at the root directory of this project:
+-  **01_captureAndSaveGestures_roboticGripper.ipynb**
+-  **02_trainModel_roboticGripper.ipynb**
+-  **03_operation_roboticGripper.ipynb**
 
-The project demands 3 phases:
+After all, the project demands at least 3 phases:
 
 - Capture the gestures (with values) to future use in supervised learning.
 - Train a model using deep learning neural network buid with Keras/TensorFlow.
