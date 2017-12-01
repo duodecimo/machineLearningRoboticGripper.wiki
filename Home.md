@@ -2,13 +2,13 @@
 
 
 This project uses gestures to control a robotic gripper.
-The gestures are captured by a webcam. They are classifyed into basic commands and then transmitted via USB to a Arduino board, that translates them into action.
+The gestures may be captured by an webcam. Other image sources, like an android phone, may be used as well. Captured gestures are classified into basic commands and then transmitted via USB to an Arduino board, that translates them into action.
 The gestures are trainned by a deep learning neural network.
 The resulting model is used to predict the meaning of a gesture.
 
 ## Materials
 
-To be able to run this project, users will definitely need some materials (or equivalent stuff): 
+To be able to run the full project, users will definitely need some materials (or equivalent stuff): 
   - Arduino prototyping board (i.e. Uno, Leonardo, etc)
   - USB cable for the Arduino board.
   - protoboard
@@ -33,15 +33,16 @@ To be able to run this project, users will definitely need some materials (or eq
 
 ## Installation
 
-Users are invited to install [anaconda](https://conda.io/docs/user-guide/install/index.htm).
-Then, they can create an environment (if you are new to python/anaconda, you can learn about it [here](https://conda.io/docs/user-guide/tasks/manage-environments.html) ).
+Users are invited to install [anaconda](https://conda.io/docs/user-guide/install/index.htm). The python 3.x version is recomended, as the python code used is for version 3, and there are sure some differences from python 2.x code. I belive that the code may be adapted to python 2.x, but this may demand a lot of work.
+
+With anaconda installed, they can create an environment (if you are new to python/anaconda, you can learn about it [here](https://conda.io/docs/user-guide/tasks/manage-environments.html) ).
 The environment may be created using the file **duo_ml.yml**, that can be obtainned on the root of this project.
-Once again, if you a re new to anaconda you can learn how to create an environment from a file [here](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).
+Once again, if you are new to anaconda you can learn how to create an environment from a file [here](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).
 this should be enough to run the project python code.
 
-Users should install also a [Arduino IDE](https://www.arduino.cc/en/Main/Software).
+Users should install also an [Arduino IDE](https://www.arduino.cc/en/Main/Software).
 
-Finally, the user should clone this repository (if someone is reading this here, at least must know github. There are instructions on github site how to clone a project).
+Finally, users should clone this repository (if someone is reading this here, at least must know github. There are instructions on github site how to clone a project).
 
 ## Knowing what to expect
 
@@ -49,7 +50,9 @@ There is a very rudimentary video of the project working on youtube (portuguese 
 
 ## Getting the job done
 
-The **roboticGripper.ipynb** present in the root of this project is a [jupyter notebook](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb) with the complete code of this project plainly functional (but in it's first version, so, there is room for a lot of improvement).
+As an early version, the [jupyter notebook](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb) **roboticGripper.ipynb**, that can be obteainned on the root of this project, has a complete code implementing the full project (but in it's first version, so, there is room for a lot of improvement).
+
+I believe it is worth to divide the code into at least 3 separate notebooks, more adequate to the nature of the project. I intend to take care of this task as soon as possible.
 
 The project demands 3 phases:
 
