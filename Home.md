@@ -24,7 +24,7 @@ To be able to run the full project, users will definitely need some materials (o
 |------|-----------------------------|
 |Arduino Uno | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/arduinoUno.jpg" width="200"> |
 |Arduino USB cable| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/usbCable.jpg" width="200"> |
-|protoboard | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/protobard.jpg" width="200"> |
+|protoboard | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/protoboard.jpg" width="200"> |
 |jumpers | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/jumpers.jpg" width="200"> |
 |robotic gripper | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripper.jpg" width="200"> |
 |power source | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/powersource.jpg" width="200"> |
