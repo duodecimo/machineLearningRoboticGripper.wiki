@@ -50,9 +50,11 @@ There is a very rudimentary video of the project working on youtube (portuguese 
 
 ## Getting the job done
 
-As an early version, the [jupyter notebook](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb) **roboticGripper.ipynb**, that can be obteainned on the root of this project, has a complete code implementing the full project (but in it's first version, so, there is room for a lot of improvement).
+As an early version, the [jupyter notebook](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb) **roboticGripper.ipynb**, that can be obtainned on the root directory of this repository, (it may be soon transfered to an inner backup folder) has a complete code implementing the full project.
 
-Now we use 3 notebooks, each one executes one phase of the project, and they can be found at the root directory of this project:
+It is all at an early stage, so, there sure is a lot of room for improvements.
+
+Now we use 3 notebooks, each one executes one phase of the project, and they can be found at the root directory of this repository:
 -  **01_captureAndSaveGestures_roboticGripper.ipynb**
 -  **02_trainModel_roboticGripper.ipynb**
 -  **03_operation_roboticGripper.ipynb**
@@ -64,3 +66,5 @@ After all, the project demands at least 3 phases:
 - Use the model predicted commands to operate the robotic gripper.
 
 Have fun!
+
+by Duodécimo, December, 2017.
