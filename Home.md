@@ -37,7 +37,7 @@ Users are invited to install [anaconda](https://conda.io/docs/user-guide/install
 
 With anaconda installed, they can create an environment (if you are new to python/anaconda, you can learn about it [here](https://conda.io/docs/user-guide/tasks/manage-environments.html) ).
 The environment may be created using the file **duo_ml.yml**, that can be obtainned on the root of this project.
-Once again, if you are new to anaconda you can learn how to create an environment from a file [here](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).
+Once again, if you are new to anaconda you can learn how to create an environment from a file [here](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file). Note that by creating and then using the environment will install all nescessary code packages needed in the correct (original used) versions. So, any attempt to directly install code packages may broke the code here.
 this should be enough to run the project python code.
 
 Users should install also an [Arduino IDE](https://www.arduino.cc/en/Main/Software).
@@ -62,9 +62,9 @@ Now we use 3 notebooks, each one executes one phase of the project, and they can
 After all, the project demands at least 3 phases:
 
 - Capture the gestures (with values) to future use in supervised learning.
-- Train a model using deep learning neural network buid with Keras/TensorFlow.
+- Train a model using deep learning neural network buid with [Keras/TensorFlow](https://keras.io/).
 - Use the model predicted commands to operate the robotic gripper.
 
 Have fun!
 
-by Duodécimo, December, 2017.
+©Duodécimo, December, 2017.
