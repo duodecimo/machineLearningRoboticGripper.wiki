@@ -6,7 +6,7 @@
 ***
 
 
-##English Version
+## English Version
 
 [Machine Learning Robotic Gripper](https://github.com/duodecimo/machineLearningRoboticGripper/wiki#machinelearningroboticgripper)
 - [Materials](https://github.com/duodecimo/machineLearningRoboticGripper/wiki#materials)
@@ -18,7 +18,7 @@
 
 ***
 
-##Versão Português Brasileiro
+## Versão Português Brasileiro
 
 [Garra Robótica com Aprendizagem de máquina](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home)
 
