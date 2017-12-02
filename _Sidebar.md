@@ -1,6 +1,6 @@
 [Versão em português brasileiro](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home)
 - [Materiais](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home#materiais)
-- [guia visual para os materiais](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home#um-guia-visual-para-os-materiais-do- projeto)
+- [guia visual para os materiais](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home#um-guia-visual-para-os-materiais-do-projeto)
 - [Instalação](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home#instalação)
 - [Saiba o que esperar](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home#saiba-o-que-esperar)
 - [Pondo a mão na massa](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home#pondo-a-mão-na-massa)
