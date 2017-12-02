@@ -23,13 +23,13 @@ Para executar a totalidade deste projeto, os usuários vão, sem sombra de dúvi
 |material|imagem|
 |------|-----------------------------|
 |Arduino Uno | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/arduinoUno.jpg" width="200"> |
-|Arduino USB cable| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/usbCable.jpg" width="200"> |
-|protoboard | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/protoboard.jpg" width="200"> |
-|jumpers | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/jumpers.jpg" width="200"> |
-|robotic gripper | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripper.jpg" width="200"> |
-|power source | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/powersource.jpg" width="200"> |
-|desktop computer | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg" width="200"> |
-|webcam | <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/webcam.jpg" width="200"> |
+|cabo USB Arduino| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/usbCable.jpg" width="200"> |
+|placa de prototipagem| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/protoboard.jpg" width="200"> |
+|jumpers| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/jumpers.jpg" width="200"> |
+|garra robótica| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripper.jpg" width="200"> |
+|fonte externa| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/powersource.jpg" width="200"> |
+|computador| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/roboticGripperWebcam.jpg" width="200"> |
+|câmera web| <img src="https://github.com/duodecimo/machineLearningRoboticGripper/blob/master/images/webcam.jpg" width="200"> |
 
 ## Instalação
 
