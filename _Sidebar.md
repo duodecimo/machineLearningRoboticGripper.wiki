@@ -1,12 +1,7 @@
-[English Version](#english-version)
-
-[Versão Português Brasileiro](#versão-português-brasileiro)
-
+[English Version](https://github.com/duodecimo/machineLearningRoboticGripper/wiki#machinelearningroboticgripper)
+[Versão Português Brasileiro](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home)
 
 ***
-
-
-## English Version
 
 [Machine Learning Robotic Gripper](https://github.com/duodecimo/machineLearningRoboticGripper/wiki#machinelearningroboticgripper)
 - [Materials](https://github.com/duodecimo/machineLearningRoboticGripper/wiki#materials)
@@ -15,11 +10,7 @@
 - [Knowing what to expect](https://github.com/duodecimo/machineLearningRoboticGripper/wiki#knowing-what-to-expect)
 - [Getting the job done](https://github.com/duodecimo/machineLearningRoboticGripper/wiki#getting-the-job-done)
 
-
 ***
-
-## Versão Português Brasileiro
-
 [Garra Robótica com Aprendizagem de máquina](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home)
 
 - [Materiais](https://github.com/duodecimo/machineLearningRoboticGripper/wiki/pt_BR:Home#materiais)
