@@ -33,11 +33,12 @@ Para executar a totalidade deste projeto, os usuários vão, sem sombra de dúvi
 
 ## Instalação
 
-Os usuários são incentivados a instalar o [anaconda](https://conda.io/docs/user-guide/install/index.htm). A versão com python 3.x é a recomendada, pois o código python utilizado é para a versão 3,e com certeza existem diferenças para o código do python 2.x. Eu acredito que o código pode ser adaptado para python 2.x, mas isto com certeza exige um trabalho considerável.
+Os usuários são incentivados a instalar o [anaconda](https://conda.io/docs/user-guide/install/index.htm). A versão com python 3.x é a recomendada, pois o código python utilizado é para a versão 3, e com certeza existem diferenças para o código do python 2.x. Eu acredito que o código pode ser adaptado para python 2.x, mas isto com certeza exige um trabalho considerável.
 
 Com anaconda instalado, pode ser criado um ambiente (_environment_) (se você é iniciante em python/anaconda, pode aprender sobre eles [aqui](https://conda.io/docs/user-guide/tasks/manage-environments.html) ).
 O ambiente (_environment_) pode ser criado utilizando o arquivo **duo_ml.yml**, que pode ser obtido na raiz deste repositório.
-Mais uma vez, ser você é iniciante em anaconda pode aprender como criar um ambiente (_environment_) a partir de um arquivo [aqui](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file). Note que ao criar e depois utilizar o ambiente vai instalar todos os pacotes de código nas versões corretas (ou seja, as utilizadas originalmente). Portanto, qualquer tentativa de instalar diretamente pacotes de código pode quebrar o código do projeto.
+
+Mais uma vez, se você é iniciante em anaconda pode aprender como criar um ambiente (_environment_) a partir de um arquivo [aqui](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file). Note que ao criar e depois utilizar o ambiente vai instalar todos os pacotes de código nas versões corretas (ou seja, as utilizadas originalmente). Portanto, qualquer tentativa de instalar diretamente pacotes de código pode quebrar o código do projeto.
 Isto deve ser suficiente para rodar o código python do projeto.
 
 Os usuários devem instalar também um [Arduino IDE](https://www.arduino.cc/en/Main/Software).
