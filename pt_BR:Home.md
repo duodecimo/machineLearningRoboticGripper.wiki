@@ -47,11 +47,11 @@ Finalmente, os usuários devem clonar este repositório (alguém lendo este docu
 
 ## Saiba o que esperar
 
-Existe um vídeo bastante rudimentar do projeto em ação no youtube. Você pode assisti-lo [aqui](https://youtu.be/2g8e_4U-850).
+Existe um vídeo bastante rudimentar do projeto em ação no youtube. Clique na imagem abaixo para assistir.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=2g8e_4U-850
 " target="_blank"><img src="http://img.youtube.com/vi/2g8e_4U-850/0.jpg" 
-alt="A garra no youtube" width="240" height="180" border="10" /></a>
+alt="A garra no youtube" width="480" height="360" border="10" /></a>
 
 ## Pondo a mão na massa
 
