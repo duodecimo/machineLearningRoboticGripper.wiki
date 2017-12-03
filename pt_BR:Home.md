@@ -49,6 +49,10 @@ Finalmente, os usuários devem clonar este repositório (alguém lendo este docu
 
 Existe um vídeo bastante rudimentar do projeto em ação no youtube. Você pode assisti-lo [aqui](https://youtu.be/2g8e_4U-850).
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=2g8e_4U-850
+" target="_blank"><img src="http://img.youtube.com/vi/2g8e_4U-850/0.jpg" 
+alt="A garra no youtube" width="240" height="180" border="10" /></a>
+
 ## Pondo a mão na massa
 
 São utilizados três cadernos jupyter [(_jupyter notebook_)](http://nbviewer.jupyter.org/github/ipython/ipython/blob/3.x/examples/Notebook/Index.ipynb), cada um executando uma das fases do projeto, e que podem ser obtidos no diretório raiz deste repositório:
