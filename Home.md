@@ -46,7 +46,11 @@ Finally, users should clone this repository (if someone is reading this here, at
 
 ## Knowing what to expect
 
-There is a very rudimentary video of the project working on youtube (portuguese spoken, but even if you do not speak portuguese, the visual is there). You can watch it [here](https://youtu.be/2g8e_4U-850).
+There is a very rudimentary video of the project working on youtube (portuguese spoken, but even if you do not speak portuguese, the visual is there). Click in the image below to watch it.
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=2g8e_4U-850
+" target="_blank"><img src="http://img.youtube.com/vi/2g8e_4U-850/0.jpg" 
+alt="A garra no youtube" width="480" height="360" border="10" /></a>
 
 ## Getting the job done
 
